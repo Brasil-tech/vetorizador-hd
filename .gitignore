@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.dxf
+*.svg
+*.pdf
+scratch/
+uploads/
+outputs/
+.env
+.venv/
+env/
+venv/
